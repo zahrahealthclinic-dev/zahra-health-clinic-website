@@ -49,8 +49,8 @@ add('doctors', 'Meet the doctors', 'Dr. Hina Wazir — RMP, Cosmetologist. Dr. A
     ['doctors', 'doctor', 'doctar', 'doctor list', 'team', 'specialists', 'kon doctor', 'kaun doctor', 'doctor kaun', 'doctor ka naam', 'ڈاکٹر'], 'doctors.html', 'clinic');
 add('services', 'Clinic services', 'The clinic offers laser and aesthetic treatments, dermatology consultations, hair/body/minor procedures, and diabetes and weight management care. Ask about a treatment by name, for example HydraFacial, hair laser, Botox, PRP, acne scars or diabetes.',
     ['services', 'treatments', 'what do you offer', 'kya services', 'kya treatment', 'ilaj', 'علاج'], 'services.html', 'clinic');
-add('results', 'Before and after gallery', 'You can view the published before-and-after examples in the homepage gallery. Individual results vary; these examples do not guarantee a specific outcome.',
-    ['before after', 'before and after', 'gallery', 'photos', 'pictures', 'results', 'tasveer', 'tasveerain'], 'index.html#gallery', 'clinic');
+add('results', 'Before and after gallery', 'Visit the Before & After page for treatment photos and descriptions. Individual results vary.',
+    ['before after', 'before and after', 'gallery', 'photos', 'pictures', 'results', 'tasveer', 'tasveerain'], 'before-after.html', 'clinic');
 add('reviews', 'Patient reviews', 'Published patient experiences are available on the Reviews page. Experiences and results can differ between individuals.',
     ['review', 'reviews', 'testimonial', 'testimonials', 'feedback', 'patient experience'], 'reviews.html', 'clinic');
 add('why-us', 'Why choose the clinic?', 'The clinic describes a personalized, doctor-guided approach, treatment planning around individual needs, professional guidance and aftercare support.',
@@ -119,7 +119,7 @@ divs(read('doctors.html'), 'doctor-card').forEach((block, i) => {
     const qualifications = [...details.matchAll(/<p>([\s\S]*?)<\/p>/g)].map(m => plain(m[1]));
     add('doctor-' + id, title, [specialty, ...qualifications].join('\n'), [title, ...doctorAliases[i]], 'doctors.html#' + id, 'doctor');
 });
-for (const file of ['index.html', 'services.html', 'doctors.html', 'reviews.html', 'why-us.html', 'faq.html']) {
+for (const file of ['index.html', 'services.html', 'doctors.html', 'reviews.html', 'why-us.html', 'faq.html', 'before-after.html']) {
     for (const block of divs(read(file), 'faq-item')) {
         const button = block.match(/<button\b[^>]*class="faq-question"[^>]*>([\s\S]*?)<\/button>/);
         const answer = divs(block, 'faq-answer')[0];

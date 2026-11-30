@@ -174,7 +174,7 @@
     {
       "id": "results",
       "title": "Before and after gallery",
-      "answer": "You can view the published before-and-after examples in the homepage gallery. Individual results vary; these examples do not guarantee a specific outcome.",
+      "answer": "Visit the Before & After page for treatment photos and descriptions. Individual results vary.",
       "aliases": [
         "before after",
         "before and after",
@@ -185,7 +185,7 @@
         "tasveer",
         "tasveerain"
       ],
-      "source": "index.html#gallery",
+      "source": "before-after.html",
       "category": "clinic"
     },
     {
@@ -783,7 +783,7 @@
     {
       "id": "faq-58",
       "title": "Can I see before-and-after results?",
-      "answer": "Visit our before-and-after results section to explore available examples.",
+      "answer": "Visit our before-and-after results page to explore available examples.",
       "aliases": [
         "Can I see before-and-after results?"
       ],
@@ -948,6 +948,46 @@
         "How do I book an appointment?"
       ],
       "source": "faq.html",
+      "category": "faq"
+    },
+    {
+      "id": "faq-75",
+      "title": "Which treatments are shown in the gallery?",
+      "answer": "The gallery includes examples of acne scar treatment, mole removal, xanthelasma and melasma treatment, lip enhancement, and scalp PRP.",
+      "aliases": [
+        "Which treatments are shown in the gallery?"
+      ],
+      "source": "before-after.html",
+      "category": "faq"
+    },
+    {
+      "id": "faq-76",
+      "title": "How do I enlarge a treatment photo?",
+      "answer": "Tap or click a photo to open a larger view. Use the arrows to move between photos and the close button to return to the gallery.",
+      "aliases": [
+        "How do I enlarge a treatment photo?"
+      ],
+      "source": "before-after.html",
+      "category": "faq"
+    },
+    {
+      "id": "faq-77",
+      "title": "Can I expect the same results as the photos?",
+      "answer": "Results vary with the condition being treated, the treatment and how each person responds. During a consultation, you can ask what to expect for your own concern.",
+      "aliases": [
+        "Can I expect the same results as the photos?"
+      ],
+      "source": "before-after.html",
+      "category": "faq"
+    },
+    {
+      "id": "faq-78",
+      "title": "Can I discuss a photo during my consultation?",
+      "answer": "Yes. You can book a consultation and show the clinic team the photo you are interested in when you discuss your concerns.",
+      "aliases": [
+        "Can I discuss a photo during my consultation?"
+      ],
+      "source": "before-after.html",
       "category": "faq"
     }
   ]

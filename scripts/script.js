@@ -505,11 +505,11 @@ if (backToTopBtn) {
 // Scroll par elements ko reveal karna
 // ============================================
 const autoRevealTargets = document.querySelectorAll(
-    'section h1, section h2, section h3, section h4, section p, section li, section .btn, section .service-card, section .doctor-card, section .why-card, section .testimonial-card, section .timing-card, section .contact-card, section .gallery-item, footer .footer-section'
+    'section h1, section h2, section h3, section h4, section p, section li, section .btn, section .service-card, section .doctor-card, section .why-card, section .testimonial-card, section .timing-card, section .contact-card, footer .footer-section'
 );
 
 autoRevealTargets.forEach((element, index) => {
-    if (element.closest('.hero-background, .gallery-modal, .service-modal')) return;
+    if (element.closest('.hero-background, .gallery-item, .gallery-modal, .service-modal')) return;
 
     if (!element.hasAttribute('data-aos')) {
         if (element.matches('.btn')) {
@@ -860,33 +860,37 @@ const modalClose = document.getElementById('modalClose');
 const modalPrev = document.getElementById('modalPrev');
 const modalNext = document.getElementById('modalNext');
 let currentGalleryIndex = 0;
+let galleryTrigger;
 let touchStartX = 0;
 let touchEndX = 0;
 
-function openGalleryModal(index) {
+function openGalleryModal(index, trigger) {
     currentGalleryIndex = index;
+    galleryTrigger = trigger;
     updateModalContent();
     galleryModal.classList.add('active');
     document.body.style.overflow = 'hidden';
+    modalClose.focus();
 }
 
 function closeGalleryModal() {
     galleryModal.classList.remove('active');
-    document.body.style.overflow = 'auto';
+    document.body.style.overflow = '';
+    galleryTrigger.focus();
 }
 
 function updateModalContent() {
     const item = galleryItems[currentGalleryIndex];
-    const title = item.getAttribute('data-title') || item.querySelector('p').textContent;
-    const description = item.getAttribute('data-description') || 'Premium treatment at Zahra Health Clinic';
-    const imageSrc = item.getAttribute('data-image');
+    const title = item.querySelector('.gallery-copy :is(h2, h3)').textContent;
+    const description = item.dataset.description || item.querySelector('.gallery-copy p').textContent;
+    const image = item.querySelector('img');
 
     document.getElementById('modalTitle').textContent = title;
     document.getElementById('modalDescription').textContent = description;
     document.getElementById('currentSlide').textContent = currentGalleryIndex + 1;
     document.getElementById('totalSlides').textContent = galleryItems.length;
-    document.getElementById('modalImage').src = imageSrc;
-    document.getElementById('modalImage').alt = title;
+    document.getElementById('modalImage').src = image.src;
+    document.getElementById('modalImage').alt = image.alt;
 }
 
 function nextGallerySlide() {
@@ -901,14 +905,135 @@ function prevGallerySlide() {
 
 // Gallery buttons ke click handlers
 galleryItems.forEach((item, index) => {
-    const galleryBtn = item.querySelector('.gallery-btn');
-    if (galleryBtn) {
-        galleryBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            openGalleryModal(index);
-        });
-    }
+    const galleryButton = item.querySelector('.gallery-image');
+    galleryButton.addEventListener('click', () => openGalleryModal(index, galleryButton));
 });
+
+function initGalleryCarousel(track, controls) {
+    const cards = Array.from(track.children);
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const desktop = window.matchMedia('(min-width: 761px) and (hover: hover) and (pointer: fine)');
+    const autoplay = controls.querySelector('[data-gallery-autoplay]');
+    const copies = [];
+    let loopWidth = 0;
+    let hovered = false;
+    let paused = false;
+    let resumeAfter = 0;
+    let frameId = 0;
+    let lastFrame = 0;
+    let fraction = 0;
+    let visible = false;
+
+    function measureLoop() {
+        loopWidth = copies.length ? copies[0].offsetLeft - cards[0].offsetLeft : 0;
+    }
+
+    function advance(time) {
+        frameId = requestAnimationFrame(advance);
+        const elapsed = Math.min(time - (lastFrame || time), 48);
+        lastFrame = time;
+        const focus = document.activeElement;
+        if (paused || hovered || time < resumeAfter || galleryModal.classList.contains('active')
+            || (track.contains(focus) && focus.matches(':focus-visible'))) return;
+
+        // scrollLeft can round fractional pixels, so carry the unused fraction into the next frame.
+        fraction += elapsed * 0.035;
+        const pixels = Math.floor(fraction);
+        if (pixels) {
+            fraction -= pixels;
+            track.scrollLeft = (track.scrollLeft + pixels) % loopWidth;
+        }
+    }
+
+    function updateAnimation() {
+        if (loopWidth && visible) {
+            if (!frameId) frameId = requestAnimationFrame(advance);
+        } else {
+            cancelAnimationFrame(frameId);
+            frameId = 0;
+            lastFrame = 0;
+        }
+    }
+
+    function updateLoop() {
+        const canLoop = desktop.matches && !motion.matches;
+        if (canLoop && !copies.length) {
+            cards.forEach((card, index) => {
+                const copy = card.cloneNode(true);
+                const button = copy.querySelector('.gallery-image');
+                copy.setAttribute('aria-hidden', 'true');
+                button.tabIndex = -1;
+                button.addEventListener('click', () => openGalleryModal(index, button));
+                copies.push(copy);
+            });
+            track.append(...copies);
+        } else if (!canLoop && copies.length) {
+            const position = track.scrollLeft % loopWidth;
+            copies.splice(0).forEach(copy => copy.remove());
+            track.scrollLeft = position;
+        }
+        track.classList.toggle('is-looping', canLoop);
+        autoplay.hidden = !canLoop;
+        measureLoop();
+        updateAnimation();
+    }
+
+    function move(direction) {
+        const stride = cards[1].offsetLeft - cards[0].offsetLeft;
+        const end = track.scrollWidth - track.clientWidth;
+        let left = track.scrollLeft;
+        let behavior = motion.matches ? 'instant' : 'smooth';
+        resumeAfter = performance.now() + 900;
+
+        if (loopWidth && left >= loopWidth - 2 && direction > 0) {
+            left = Math.max(0, left - loopWidth);
+            track.scrollLeft = left;
+        }
+
+        let target = direction > 0
+            ? (Math.floor((left + 2) / stride) + 1) * stride
+            : (Math.ceil((left - 2) / stride) - 1) * stride;
+
+        if (direction < 0 && left <= 2) {
+            target = loopWidth ? loopWidth - stride : end;
+            behavior = 'instant';
+        } else if (!loopWidth && direction > 0 && left >= end - 2) {
+            target = 0;
+            behavior = 'instant';
+        }
+        track.scrollTo({ left: target, behavior });
+    }
+
+    controls.querySelectorAll('[data-gallery-step]').forEach(button => {
+        button.addEventListener('click', () => move(Number(button.dataset.galleryStep)));
+    });
+    autoplay.addEventListener('click', () => {
+        paused = !paused;
+        autoplay.textContent = paused ? 'Play' : 'Pause';
+        autoplay.setAttribute('aria-label', paused ? 'Play automatic photo scrolling' : 'Pause automatic photo scrolling');
+    });
+    track.addEventListener('pointerenter', event => { hovered = event.pointerType === 'mouse'; });
+    track.addEventListener('pointerleave', () => { hovered = false; });
+    desktop.addEventListener('change', updateLoop);
+    motion.addEventListener('change', updateLoop);
+    new ResizeObserver(() => {
+        measureLoop();
+        updateAnimation();
+    }).observe(track);
+    new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        updateAnimation();
+    }).observe(track);
+
+    track.classList.add('has-controls');
+    controls.hidden = false;
+    updateLoop();
+}
+
+const homeGalleryTrack = document.getElementById('homeGalleryTrack');
+if (homeGalleryTrack && galleryItems.length > 1) {
+    initGalleryCarousel(homeGalleryTrack, document.getElementById('homeGalleryControls'));
+}
 
 // Modal ke controls
 if (modalClose) {
@@ -943,6 +1068,16 @@ document.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowLeft') prevGallerySlide();
         if (e.key === 'ArrowRight') nextGallerySlide();
         if (e.key === 'Escape') closeGalleryModal();
+        if (e.key === 'Tab') {
+            const lastControl = galleryModal.querySelector('.modal-actions a');
+            if (e.shiftKey && document.activeElement === modalClose) {
+                e.preventDefault();
+                lastControl.focus();
+            } else if (!e.shiftKey && document.activeElement === lastControl) {
+                e.preventDefault();
+                modalClose.focus();
+            }
+        }
     }
 });
 

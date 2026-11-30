@@ -58,7 +58,7 @@
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Main stylesheet -->
-    <link rel="stylesheet" href="css/styles.css?v=20261026-carousel">
+    <link rel="stylesheet" href="css/styles.css?v=20261130-doctor-portraits">
     <link rel="stylesheet" href="css/home-images.css?v=20261026-care-placement">
 
     <!-- Client-provided homepage structured data -->
@@ -524,7 +524,7 @@
                 </li>
                 <li><a href="why-us.html" class="nav-link">Why Choose Us</a></li>
                 <li><a href="reviews.html" class="nav-link">Reviews</a></li>
-                <li><a href="index.html#gallery" class="nav-link">Before &amp; After</a></li>
+                <li><a href="before-after.html" class="nav-link">Before &amp; After</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
                 <li><a href="booking.html" class="nav-cta">Book Appointment</a></li>
             </ul>
@@ -790,7 +790,7 @@
             <div class="doctors-grid">
                 <!-- Doctor 1: Dr. Hina Wazir -->
                 <div class="doctor-card" data-aos="fade-up">
-                    <div class="doctor-image">
+                    <div class="doctor-image doctor-image-portrait">
                         <img src="assets/doctors/dr-hina-wazir.jpeg" alt="Dr. Hina Wazir, RMP and Cosmetologist"
                             loading="lazy">
                         <div class="doctor-badge">
@@ -812,7 +812,7 @@
 
                 <!-- Doctor 2: Dr. Ahmed Khalil -->
                 <div class="doctor-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="doctor-image">
+                    <div class="doctor-image doctor-image-portrait">
                         <img src="assets/doctors/dr-ahmed-khalil.jpeg"
                             alt="Dr. Ahmed Khalil, Diabetes Consultant and General Physician" loading="lazy">
                         <div class="doctor-badge">
@@ -1186,196 +1186,128 @@
     </section>
 
     <!-- Gallery section -->
-    <section class="gallery" id="gallery">
+    <section class="gallery" id="gallery" aria-labelledby="home-gallery-title">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Real Results. Expert Care. Confident You.</h2>
-                <p class="section-subtitle">Explore genuine treatment results where available, including examples of
-                    acne scar rejuvenation, mole removal, xanthelasma, melasma treatment and lip enhancement.</p>
+                <h2 class="section-title" id="home-gallery-title">Real Results. Expert Care. Confident You.</h2>
+                <p class="section-subtitle">Explore before-and-after photos of treatments for acne scars, moles,
+                    xanthelasma, melasma, hair thinning and more.</p>
             </div>
-
-            <div class="gallery-grid">
-                <div class="gallery-item" data-image="assets/before-after/acne-scars-before-after.jpeg"
-                    data-title="Acne Scar Rejuvenation"
-                    data-description="Before and after acne scar treatment focused on improving texture, tone, and overall skin quality.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/acne-scars-before-after.jpeg"
-                            alt="Acne scar before and after treatment result" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Acne Scar Rejuvenation</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+            <div class="gallery-track" id="homeGalleryTrack">
+                <article class="gallery-item" data-description="A side-by-side comparison of cheek texture and acne scarring before and after treatment.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Acne Scar Rejuvenation photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/acne-scars-before-after.jpeg" width="1080" height="1333"
+                            alt="Acne Scar Rejuvenation before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Acne Scar Rejuvenation</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/mole-removal-before-after.jpeg"
-                    data-title="Mole Removal"
-                    data-description="Precision mole removal result with a smoother and cleaner skin appearance after treatment.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/mole-removal-before-after.jpeg"
-                            alt="Mole removal before and after treatment result" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Mole Removal</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="Close-up photos show a raised mole before removal and the appearance of the same area afterward.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Mole Removal photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/mole-removal-before-after.jpeg" width="1080" height="1347"
+                            alt="Mole Removal before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Mole Removal</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/xanthelasma-before-after.jpeg"
-                    data-title="Xanthelasma Treatment"
-                    data-description="Treatment for xanthelasma around the eyes with visible improvement in appearance and skin clarity.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/xanthelasma-before-after.jpeg"
-                            alt="Xanthelasma before and after treatment result" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Xanthelasma</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="A comparison of the eyelids before and after treatment for xanthelasma, the yellow patches visible near the inner corners in the first photo.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Xanthelasma Treatment photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/xanthelasma-before-after.jpeg" width="1080" height="1206"
+                            alt="Xanthelasma Treatment before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Xanthelasma Treatment</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/melasma-before-after.jpeg"
-                    data-title="Melasma Treatment"
-                    data-description="Before and after melasma treatment showing clearer tone, reduced pigmentation, and improved skin appearance.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/melasma-before-after.jpeg"
-                            alt="Melasma before and after treatment result" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Melasma Treatment</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="Side-by-side photos compare the appearance of pigmentation across the cheek before and after treatment.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Melasma Treatment photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/melasma-before-after.jpeg" width="1600" height="1128"
+                            alt="Melasma Treatment before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Melasma Treatment</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/lip-enhancement-before-after.jpeg"
-                    data-title="Lip Enhancement"
-                    data-description="Before and after lip enhancement result showing improved lip shape, symmetry, and definition.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/lip-enhancement-before-after.jpeg"
-                            alt="Lip enhancement before and after treatment result" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Lip Enhancement</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="The before-and-after photos show changes in lip shape, volume and definition.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Lip Enhancement photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/lip-enhancement-before-after.jpeg" width="738" height="1063"
+                            alt="Lip Enhancement before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Lip Enhancement</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/before-after-extra-1.jpeg"
-                    data-title="Skin Treatment Result 1"
-                    data-description="Professional dermatological treatment showing visible skin improvement and clarity after specialized care.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/before-after-extra-1.jpeg"
-                            alt="Before and after skin treatment result 1" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Treatment Result 1</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="Top-down scalp photos compare the appearance of hair coverage before and after PRP treatment.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge PRP Scalp Treatment photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/before-after-extra-1.jpeg" width="1080" height="1307"
+                            alt="PRP Scalp Treatment before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>PRP Scalp Treatment</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/before-after-extra-2.jpeg"
-                    data-title="Skin Treatment Result 2"
-                    data-description="Advanced laser treatment showing dramatic transformation and restored skin health.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/before-after-extra-2.jpeg"
-                            alt="Before and after skin treatment result 2" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Treatment Result 2</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="Close-up cheek photos compare the visibility of pitted acne scars and the surrounding skin texture.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Cheek Acne Scar Treatment photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/before-after-extra-2.jpeg" width="1075" height="1600"
+                            alt="Cheek Acne Scar Treatment before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Cheek Acne Scar Treatment</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/before-after-extra-3.jpeg"
-                    data-title="Skin Treatment Result 3"
-                    data-description="Professional aesthetic treatment demonstrating significant improvement in skin texture and tone.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/before-after-extra-3.jpeg"
-                            alt="Before and after skin treatment result 3" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Treatment Result 3</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="Side-profile photos show how the appearance of acne marks and uneven texture on the cheek changed after treatment.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Side-Profile Acne Scar Results photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/before-after-extra-3.jpeg" width="1075" height="558"
+                            alt="Side-Profile Acne Scar Results before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Side-Profile Acne Scar Results</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/before-after-extra-4.jpeg"
-                    data-title="Skin Treatment Result 4"
-                    data-description="Expert dermatological care delivering noticeable results in skin rehabilitation and rejuvenation.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/before-after-extra-4.jpeg"
-                            alt="Before and after skin treatment result 4" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Treatment Result 4</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="The top and bottom photos compare how the color and visible pigmentation on the forehead changed.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Forehead Pigmentation Results photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/before-after-extra-4.jpeg" width="1080" height="1407"
+                            alt="Forehead Pigmentation Results before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Forehead Pigmentation Results</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/before-after-extra-5.jpeg"
-                    data-title="Skin Treatment Result 5"
-                    data-description="Clinical skin treatment showcasing effective results and improved complexion through advanced therapy.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/before-after-extra-5.jpeg"
-                            alt="Before and after skin treatment result 5" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Treatment Result 5</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="Close-up photos compare the fullness and outline of the lips before and after enhancement.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Lip Volume and Definition photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/before-after-extra-5.jpeg" width="1049" height="1600"
+                            alt="Lip Volume and Definition before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Lip Volume and Definition</h3>
                     </div>
-                </div>
-
-                <div class="gallery-item" data-image="assets/before-after/before-after-extra-6.jpeg"
-                    data-title="Skin Treatment Result 6"
-                    data-description="Specialized aesthetic treatment delivering exceptional transformation and renewed skin vitality.">
-                    <div class="gallery-image">
-                        <img src="assets/before-after/before-after-extra-6.jpeg"
-                            alt="Before and after skin treatment result 6" loading="lazy">
-                        <div class="gallery-overlay">
-                            <div class="gallery-copy">
-                                <span>Before / After</span>
-                                <h3>Treatment Result 6</h3>
-                            </div>
-                            <button class="gallery-btn"><i class="fas fa-search-plus"></i></button>
-                        </div>
+                </article>
+                <article class="gallery-item" data-description="The two photos compare the appearance of uneven cheek texture and visible acne marks.">
+                    <button class="gallery-image" type="button" aria-label="Enlarge Cheek Texture and Acne Mark Results photo" aria-haspopup="dialog">
+                        <img src="assets/before-after/before-after-extra-6.jpeg" width="1080" height="1003"
+                            alt="Cheek Texture and Acne Mark Results before and after comparison" loading="lazy" decoding="async">
+                    </button>
+                    <div class="gallery-copy">
+                        <h3>Cheek Texture and Acne Mark Results</h3>
                     </div>
-                </div>
+                </article>
             </div>
-
-            <br>
-
-            <p class="gallery-disclaimer">Every patient's response to treatment can vary. Results depend on the
-                condition being treated, treatment type, skin characteristics and individual response.</p>
+            <div class="gallery-controls" id="homeGalleryControls" hidden>
+                <button type="button" data-gallery-step="-1" aria-controls="homeGalleryTrack" aria-label="Previous treatment photo">
+                    <span class="gallery-chevron gallery-chevron--previous" aria-hidden="true"></span>
+                </button>
+                <button type="button" data-gallery-autoplay aria-controls="homeGalleryTrack" hidden>Pause</button>
+                <button type="button" data-gallery-step="1" aria-controls="homeGalleryTrack" aria-label="Next treatment photo">
+                    <span class="gallery-chevron" aria-hidden="true"></span>
+                </button>
+            </div>
+            <div class="gallery-footer">
+                <a href="before-after.html" class="btn btn-primary">View Treatment Details</a>
+                <p class="gallery-disclaimer">Every patient's response to treatment can vary. Results depend on the
+                    condition being treated, treatment type, skin characteristics and individual response.</p>
+            </div>
         </div>
     </section>
 
@@ -1552,23 +1484,23 @@
     </section>
 
     <!-- Gallery modal -->
-    <div class="gallery-modal" id="galleryModal">
-        <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription">
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close photo"><i class="fas fa-times"></i></button>
 
-        <button class="modal-nav modal-prev" id="modalPrev"><i class="fas fa-chevron-left"></i></button>
-        <button class="modal-nav modal-next" id="modalNext"><i class="fas fa-chevron-right"></i></button>
+        <button class="modal-nav modal-prev" id="modalPrev" type="button" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+        <button class="modal-nav modal-next" id="modalNext" type="button" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
 
         <div class="modal-content">
             <div class="modal-image-container">
-                <img id="modalImage" class="modal-image" src="" alt="Before and after treatment preview">
+                <img id="modalImage" class="modal-image" alt="Before and after treatment preview">
                 <div class="modal-image-counter">
-                    <span id="currentSlide">1</span> / <span id="totalSlides">3</span>
+                    <span id="currentSlide"></span> / <span id="totalSlides"></span>
                 </div>
             </div>
 
             <div class="modal-details">
-                <h2 id="modalTitle">Treatment Title</h2>
-                <p id="modalDescription">Treatment description goes here</p>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
                 <div class="modal-actions">
                     <a href="https://wa.me/923164364811" target="_blank" rel="noopener noreferrer"
                         class="btn btn-primary">
@@ -1661,8 +1593,8 @@
     </button>
 
     <!-- Scripts -->
-    <script src="scripts/script.js?v=20261026-carousel" defer></script>
-    <script src="scripts/chatbot/chatbot-knowledge.js?v=2" defer></script>
+    <script src="scripts/script.js?v=20261130-gallery-loop" defer></script>
+    <script src="scripts/chatbot/chatbot-knowledge.js?v=4" defer></script>
     <script src="scripts/chatbot/chatbot-engine.js?v=1" defer></script>
     <script src="scripts/chatbot/chatbot.js?v=2" defer></script>
 </body>
