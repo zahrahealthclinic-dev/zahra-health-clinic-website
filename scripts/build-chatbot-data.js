@@ -24,7 +24,10 @@ function divs(html, className) {
 }
 
 const entries = [];
-const add = (id, title, answer, aliases, source, category) => entries.push({ id, title, answer, aliases, source, category });
+const add = (id, title, answer, aliases, sourceFile, category) => {
+    const source = '/' + sourceFile.replace(/^index\.html(?=#|$)|\.html(?=#|$)/, '');
+    entries.push({ id, title, answer, aliases, source, category });
+};
 const home = read('index.html');
 const contact = read('contact.html');
 const hours = plain(home.match(/class="timing-hours">([\s\S]*?)<\/p>/)[1]);

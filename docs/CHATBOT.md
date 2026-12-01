@@ -14,7 +14,7 @@ node --test tests/chatbot.test.js
 ```
 
 Commit the generated `scripts/chatbot/chatbot-knowledge.js` with the website changes. Increment
-its `?v=` value on the eleven HTML pages when publishing refreshed answers so
+its `?v=` value on every HTML page when publishing refreshed answers so
 returning visitors receive the new file.
 
 The builder imports published FAQs, treatment cards, doctor profiles and contact
@@ -30,7 +30,7 @@ a misunderstood query.
 - `scripts/chatbot/chatbot.js`: welcome, chat UI, source links, clear/close interactions.
 - `css/chatbot.css`: theme, mobile layout and WhatsApp integration.
 
-The same clinic guide appears on all eleven pages. Conversations reset on page
+The same clinic guide appears on every page. Conversations reset on page
 navigation or reload. It answers supported questions and wording variations;
 it cannot understand every possible question like an AI model. For unknown,
 personal medical, pricing/availability confirmations and unrelated questions it

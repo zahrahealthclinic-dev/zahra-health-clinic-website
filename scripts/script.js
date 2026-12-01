@@ -389,7 +389,7 @@ function openServiceModal(serviceKey, trigger = document.activeElement) {
     serviceModalOverflow = document.body.style.overflow;
     const bookButton = document.getElementById('serviceModalBookBtn');
     if (bookButton) {
-        bookButton.href = `booking.html?treatment=${encodeURIComponent(treatmentMap[serviceKey] || 'Consultation')}`;
+        bookButton.href = `/booking?treatment=${encodeURIComponent(treatmentMap[serviceKey] || 'Consultation')}`;
     }
     serviceModalTitle.textContent = card ? card.querySelector('h3').textContent.trim() : data.title;
     serviceModalSubtitle.textContent = data.subtitle;
@@ -455,7 +455,7 @@ document.querySelectorAll('.service-link').forEach(link => {
         if (bookingSection) {
             bookingSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else if (key && treatmentMap[key]) {
-            window.location.href = `booking.html?treatment=${encodeURIComponent(treatmentMap[key])}`;
+            window.location.href = `/booking?treatment=${encodeURIComponent(treatmentMap[key])}`;
         }
     });
 });

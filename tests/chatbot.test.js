@@ -57,7 +57,9 @@ test('Published hours and appointment confirmation are accurate', () => {
 });
 test('All content sources are real local pages/anchors', () => {
     for (const entry of data.entries) {
-        const [file, anchor] = entry.source.split('#');
+        assert.match(entry.source, /^\/(?:[a-z0-9-]+)?(?:#[a-z0-9-]+)?$/);
+        const [route, anchor] = entry.source.split('#');
+        const file = route === '/' ? 'index.html' : route.slice(1) + '.html';
         const html = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
         if (anchor) assert.ok(html.includes('id="' + anchor + '"'), entry.source);
         assert.ok(entry.answer && entry.title);

@@ -1,6 +1,6 @@
 # Zahra Health Clinic website
 
-Static HTML, CSS and JavaScript website. HTML pages stay in the project root so existing `.html` URLs and links remain unchanged.
+Static HTML, CSS and JavaScript website. HTML pages stay in the project root. Vercel serves extensionless public URLs and redirects legacy `.html` URLs.
 
 ## Project layout
 
@@ -17,13 +17,7 @@ Static HTML, CSS and JavaScript website. HTML pages stay in the project root so 
 
 ## Local preview
 
-Run from this project directory and open the printed localhost address:
-
-```powershell
-python -m http.server 8767 --bind 127.0.0.1
-```
-
-No build step or npm installation is required to serve this site. When deploying, include the complete `assets/` directory along with the root HTML pages.
+Use a Vercel Preview deployment to test navigation and legacy redirects. A basic static file server can open the HTML files directly but does not apply the clean URL routing from `vercel.json`. The site has no build step.
 
 ## Refresh chatbot answers and verify
 

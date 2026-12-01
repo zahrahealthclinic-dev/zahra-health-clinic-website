@@ -31,7 +31,7 @@
         "hafta",
         "کلینک کے اوقات"
       ],
-      "source": "contact.html",
+      "source": "/contact",
       "category": "clinic"
     },
     {
@@ -50,7 +50,7 @@
         "karachi",
         "لوکیشن"
       ],
-      "source": "contact.html",
+      "source": "/contact",
       "category": "clinic"
     },
     {
@@ -69,7 +69,7 @@
         "team se baat",
         "رابطہ"
       ],
-      "source": "contact.html",
+      "source": "/contact",
       "category": "clinic"
     },
     {
@@ -87,7 +87,7 @@
         "appointment chahiye",
         "وقت لینا"
       ],
-      "source": "booking.html",
+      "source": "/booking",
       "category": "clinic"
     },
     {
@@ -105,7 +105,7 @@
         "aaj aa sakti",
         "kal appointment"
       ],
-      "source": "booking.html",
+      "source": "/booking",
       "category": "clinic"
     },
     {
@@ -132,7 +132,7 @@
         "قیمت",
         "فیس"
       ],
-      "source": "booking.html",
+      "source": "/booking",
       "category": "clinic"
     },
     {
@@ -152,7 +152,7 @@
         "doctor ka naam",
         "ڈاکٹر"
       ],
-      "source": "doctors.html",
+      "source": "/doctors",
       "category": "clinic"
     },
     {
@@ -168,7 +168,7 @@
         "ilaj",
         "علاج"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "clinic"
     },
     {
@@ -185,7 +185,7 @@
         "tasveer",
         "tasveerain"
       ],
-      "source": "before-after.html",
+      "source": "/before-after",
       "category": "clinic"
     },
     {
@@ -200,7 +200,7 @@
         "feedback",
         "patient experience"
       ],
-      "source": "reviews.html",
+      "source": "/reviews",
       "category": "clinic"
     },
     {
@@ -215,7 +215,7 @@
         "clinic kaisi",
         "about clinic"
       ],
-      "source": "why-us.html",
+      "source": "/why-us",
       "category": "clinic"
     },
     {
@@ -231,7 +231,7 @@
         "unwanted hair",
         "baal hatana"
       ],
-      "source": "aesthetic-dermatology.html#service-laser-treatment",
+      "source": "/aesthetic-dermatology#service-laser-treatment",
       "category": "service"
     },
     {
@@ -245,7 +245,7 @@
         "resurfacing",
         "laser resurfacing"
       ],
-      "source": "aesthetic-dermatology.html#service-skincare",
+      "source": "/aesthetic-dermatology#service-skincare",
       "category": "service"
     },
     {
@@ -261,7 +261,7 @@
         "muhase",
         "danay"
       ],
-      "source": "aesthetic-dermatology.html#service-dermatology",
+      "source": "/aesthetic-dermatology#service-dermatology",
       "category": "service"
     },
     {
@@ -274,7 +274,7 @@
         "hydra facial",
         "hydration facial"
       ],
-      "source": "aesthetic-dermatology.html#service-hydrafacial",
+      "source": "/aesthetic-dermatology#service-hydrafacial",
       "category": "service"
     },
     {
@@ -287,7 +287,7 @@
         "microneedling",
         "prp facial"
       ],
-      "source": "aesthetic-dermatology.html#service-rf-microneedling",
+      "source": "/aesthetic-dermatology#service-rf-microneedling",
       "category": "service"
     },
     {
@@ -302,7 +302,7 @@
         "polynucleotide",
         "profhilo"
       ],
-      "source": "aesthetic-dermatology.html#service-glutathione",
+      "source": "/aesthetic-dermatology#service-glutathione",
       "category": "service"
     },
     {
@@ -315,7 +315,7 @@
         "peels",
         "peeling"
       ],
-      "source": "aesthetic-dermatology.html#service-chemical-peels",
+      "source": "/aesthetic-dermatology#service-chemical-peels",
       "category": "service"
     },
     {
@@ -327,7 +327,7 @@
         "exosomes",
         "exosome"
       ],
-      "source": "aesthetic-dermatology.html#service-exosomes",
+      "source": "/aesthetic-dermatology#service-exosomes",
       "category": "service"
     },
     {
@@ -340,7 +340,7 @@
         "hand rejuvenation",
         "feet rejuvenation"
       ],
-      "source": "aesthetic-dermatology.html#service-hands-feet-rejuvenation",
+      "source": "/aesthetic-dermatology#service-hands-feet-rejuvenation",
       "category": "service"
     },
     {
@@ -353,7 +353,7 @@
         "wrinkles",
         "anti wrinkle"
       ],
-      "source": "aesthetic-dermatology.html#service-botox",
+      "source": "/aesthetic-dermatology#service-botox",
       "category": "service"
     },
     {
@@ -367,7 +367,7 @@
         "lip enhancement",
         "lip fillers"
       ],
-      "source": "aesthetic-dermatology.html#service-dermal-fillers",
+      "source": "/aesthetic-dermatology#service-dermal-fillers",
       "category": "service"
     },
     {
@@ -380,7 +380,7 @@
         "thread lifting",
         "face lift"
       ],
-      "source": "aesthetic-dermatology.html#service-thread-lifts",
+      "source": "/aesthetic-dermatology#service-thread-lifts",
       "category": "service"
     },
     {
@@ -394,7 +394,7 @@
         "radiesse",
         "collagen"
       ],
-      "source": "aesthetic-dermatology.html#service-biostimulators",
+      "source": "/aesthetic-dermatology#service-biostimulators",
       "category": "service"
     },
     {
@@ -406,7 +406,7 @@
         "fat dissolving",
         "double chin"
       ],
-      "source": "mole-body-minor-procedures.html#service-fat-dissolving",
+      "source": "/mole-body-minor-procedures#service-fat-dissolving",
       "category": "service"
     },
     {
@@ -421,7 +421,7 @@
         "hair thinning",
         "baal girna"
       ],
-      "source": "mole-body-minor-procedures.html#service-hair-nails-diseases",
+      "source": "/mole-body-minor-procedures#service-hair-nails-diseases",
       "category": "service"
     },
     {
@@ -433,7 +433,7 @@
         "stretch marks",
         "stretch mark"
       ],
-      "source": "mole-body-minor-procedures.html#service-stretch-marks",
+      "source": "/mole-body-minor-procedures#service-stretch-marks",
       "category": "service"
     },
     {
@@ -447,7 +447,7 @@
         "mole",
         "til hatana"
       ],
-      "source": "mole-body-minor-procedures.html#service-mole-removal",
+      "source": "/mole-body-minor-procedures#service-mole-removal",
       "category": "service"
     },
     {
@@ -459,7 +459,7 @@
         "skin tags",
         "skin tag"
       ],
-      "source": "mole-body-minor-procedures.html#service-skin-tags-removal",
+      "source": "/mole-body-minor-procedures#service-skin-tags-removal",
       "category": "service"
     },
     {
@@ -472,7 +472,7 @@
         "antioxidant injections",
         "drip"
       ],
-      "source": "mole-body-minor-procedures.html#service-antioxidant-injections",
+      "source": "/mole-body-minor-procedures#service-antioxidant-injections",
       "category": "service"
     },
     {
@@ -492,7 +492,7 @@
         "sugar",
         "wazan"
       ],
-      "source": "diabetes-weight-management.html#service-diabetes",
+      "source": "/diabetes-weight-management#service-diabetes",
       "category": "service"
     },
     {
@@ -506,7 +506,7 @@
         "hina wazir",
         "cosmetologist"
       ],
-      "source": "doctors.html#dr-hina-wazir",
+      "source": "/doctors#dr-hina-wazir",
       "category": "doctor"
     },
     {
@@ -521,7 +521,7 @@
         "general physician",
         "diabetes doctor"
       ],
-      "source": "doctors.html#dr-ahmed-khalil",
+      "source": "/doctors#dr-ahmed-khalil",
       "category": "doctor"
     },
     {
@@ -537,7 +537,7 @@
         "dermatologist",
         "skin specialist"
       ],
-      "source": "doctors.html#dr-saher-fatima",
+      "source": "/doctors#dr-saher-fatima",
       "category": "doctor"
     },
     {
@@ -547,7 +547,7 @@
       "aliases": [
         "What services does Zahra Health Clinic offer?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -557,7 +557,7 @@
       "aliases": [
         "Who is the cosmetologist at Zahra Health Clinic?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -567,7 +567,7 @@
       "aliases": [
         "Who can I consult for diabetes at Zahra Health Clinic?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -577,7 +577,7 @@
       "aliases": [
         "Does Zahra Health Clinic provide CO2 laser treatment?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -587,7 +587,7 @@
       "aliases": [
         "Is laser hair removal suitable for dark skin?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -597,7 +597,7 @@
       "aliases": [
         "What is the best skin tightening treatment?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -607,7 +607,7 @@
       "aliases": [
         "Where is Zahra Health Clinic located?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -617,7 +617,7 @@
       "aliases": [
         "How can I book an appointment?"
       ],
-      "source": "index.html",
+      "source": "/",
       "category": "faq"
     },
     {
@@ -627,7 +627,7 @@
       "aliases": [
         "Is laser hair removal safe for dark skin?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -637,7 +637,7 @@
       "aliases": [
         "How many sessions of laser hair removal will i need?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -647,7 +647,7 @@
       "aliases": [
         "What is CO2 laser resurfacing used for?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -657,7 +657,7 @@
       "aliases": [
         "How much downtime does Co2 laser have?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -667,7 +667,7 @@
       "aliases": [
         "Is the laser facial same as laser skin resurfacing?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -677,7 +677,7 @@
       "aliases": [
         "What's the best treatment for acne scars?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -687,7 +687,7 @@
       "aliases": [
         "What's the best skin tightening treatment?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -697,7 +697,7 @@
       "aliases": [
         "How long do Botox and fillers last?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -707,7 +707,7 @@
       "aliases": [
         "Will I look \"done\" after treatment?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -717,7 +717,7 @@
       "aliases": [
         "Can I see a doctor for diabetes and a skin concern in one visit?"
       ],
-      "source": "services.html",
+      "source": "/services",
       "category": "faq"
     },
     {
@@ -727,7 +727,7 @@
       "aliases": [
         "Who is the best skin specialist in Karachi for acne scars?"
       ],
-      "source": "doctors.html",
+      "source": "/doctors",
       "category": "faq"
     },
     {
@@ -737,7 +737,7 @@
       "aliases": [
         "Do you have a dermatologist in Bahria Town, Karachi?"
       ],
-      "source": "doctors.html",
+      "source": "/doctors",
       "category": "faq"
     },
     {
@@ -747,7 +747,7 @@
       "aliases": [
         "Is laser hair removal safe for dark skin?"
       ],
-      "source": "doctors.html",
+      "source": "/doctors",
       "category": "faq"
     },
     {
@@ -757,7 +757,7 @@
       "aliases": [
         "What is the difference between a cosmetologist and a dermatologist?"
       ],
-      "source": "doctors.html",
+      "source": "/doctors",
       "category": "faq"
     },
     {
@@ -767,7 +767,7 @@
       "aliases": [
         "When can I visit the clinic?"
       ],
-      "source": "doctors.html",
+      "source": "/doctors",
       "category": "faq"
     },
     {
@@ -777,7 +777,7 @@
       "aliases": [
         "Are these reviews from real patients?"
       ],
-      "source": "reviews.html",
+      "source": "/reviews",
       "category": "faq"
     },
     {
@@ -787,7 +787,7 @@
       "aliases": [
         "Can I see before-and-after results?"
       ],
-      "source": "reviews.html",
+      "source": "/reviews",
       "category": "faq"
     },
     {
@@ -797,7 +797,7 @@
       "aliases": [
         "Is CO2 laser resurfacing safe for my skin?"
       ],
-      "source": "reviews.html",
+      "source": "/reviews",
       "category": "faq"
     },
     {
@@ -807,7 +807,7 @@
       "aliases": [
         "Is laser hair removal safe for dark skin?"
       ],
-      "source": "reviews.html",
+      "source": "/reviews",
       "category": "faq"
     },
     {
@@ -817,7 +817,7 @@
       "aliases": [
         "How do I choose the best dermatologist in Karachi?"
       ],
-      "source": "reviews.html",
+      "source": "/reviews",
       "category": "faq"
     },
     {
@@ -827,7 +827,7 @@
       "aliases": [
         "How do I book a consultation?"
       ],
-      "source": "reviews.html",
+      "source": "/reviews",
       "category": "faq"
     },
     {
@@ -837,7 +837,7 @@
       "aliases": [
         "Why should I choose a skin clinic in Karachi?"
       ],
-      "source": "why-us.html",
+      "source": "/why-us",
       "category": "faq"
     },
     {
@@ -847,7 +847,7 @@
       "aliases": [
         "How do I know which aesthetic treatment is right for me?"
       ],
-      "source": "why-us.html",
+      "source": "/why-us",
       "category": "faq"
     },
     {
@@ -857,7 +857,7 @@
       "aliases": [
         "Do you provide laser treatments for different skin types?"
       ],
-      "source": "why-us.html",
+      "source": "/why-us",
       "category": "faq"
     },
     {
@@ -867,7 +867,7 @@
       "aliases": [
         "Do I need a consultation before an aesthetic treatment?"
       ],
-      "source": "why-us.html",
+      "source": "/why-us",
       "category": "faq"
     },
     {
@@ -877,7 +877,7 @@
       "aliases": [
         "Do aesthetic treatments provide permanent results?"
       ],
-      "source": "why-us.html",
+      "source": "/why-us",
       "category": "faq"
     },
     {
@@ -887,7 +887,7 @@
       "aliases": [
         "Where is Zahra Skin Laser Clinic located?"
       ],
-      "source": "why-us.html",
+      "source": "/why-us",
       "category": "faq"
     },
     {
@@ -897,7 +897,7 @@
       "aliases": [
         "Is the clinic treatment safe and certified?"
       ],
-      "source": "faq.html",
+      "source": "/faq",
       "category": "faq"
     },
     {
@@ -907,7 +907,7 @@
       "aliases": [
         "How long do results typically last?"
       ],
-      "source": "faq.html",
+      "source": "/faq",
       "category": "faq"
     },
     {
@@ -917,7 +917,7 @@
       "aliases": [
         "Is there downtime after treatments?"
       ],
-      "source": "faq.html",
+      "source": "/faq",
       "category": "faq"
     },
     {
@@ -927,7 +927,7 @@
       "aliases": [
         "What is the cost range for treatments?"
       ],
-      "source": "faq.html",
+      "source": "/faq",
       "category": "faq"
     },
     {
@@ -937,7 +937,7 @@
       "aliases": [
         "Do you offer payment plans?"
       ],
-      "source": "faq.html",
+      "source": "/faq",
       "category": "faq"
     },
     {
@@ -947,7 +947,7 @@
       "aliases": [
         "How do I book an appointment?"
       ],
-      "source": "faq.html",
+      "source": "/faq",
       "category": "faq"
     },
     {
@@ -957,7 +957,7 @@
       "aliases": [
         "Which treatments are shown in the gallery?"
       ],
-      "source": "before-after.html",
+      "source": "/before-after",
       "category": "faq"
     },
     {
@@ -967,7 +967,7 @@
       "aliases": [
         "How do I enlarge a treatment photo?"
       ],
-      "source": "before-after.html",
+      "source": "/before-after",
       "category": "faq"
     },
     {
@@ -977,7 +977,7 @@
       "aliases": [
         "Can I expect the same results as the photos?"
       ],
-      "source": "before-after.html",
+      "source": "/before-after",
       "category": "faq"
     },
     {
@@ -987,7 +987,7 @@
       "aliases": [
         "Can I discuss a photo during my consultation?"
       ],
-      "source": "before-after.html",
+      "source": "/before-after",
       "category": "faq"
     }
   ]
