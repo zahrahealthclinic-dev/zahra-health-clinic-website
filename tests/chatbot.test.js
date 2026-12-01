@@ -72,7 +72,7 @@ test('Oversized input and empty input handled', () => {
 test('Every page loads scripts in dependency order; no API call/storage in chatbot code', () => {
     const root = path.join(__dirname, '..');
     for (const file of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
-        const html = fs.readFileSync(path.join(root, file), 'utf8');
+        const html = fs.readFileSync(path.join(root, file), 'utf8').replaceAll('src="/scripts/', 'src="scripts/');
         assert.ok(html.includes('src="scripts/chatbot/chatbot-knowledge.js'));
         assert.ok(html.includes('src="scripts/chatbot/chatbot-engine.js'));
         assert.ok(html.includes('src="scripts/chatbot/chatbot.js'));
