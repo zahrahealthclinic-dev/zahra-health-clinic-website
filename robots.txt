@@ -1,3 +1,4 @@
+
 User-agent: Googlebot
 Allow: /*.css$
 User-agent: Googlebot-Image
@@ -8,4 +9,4 @@ Allow: /
 Sitemap: https://www.zahraskinlaserclinicbydrhina.com/sitemap.xml
 Disallow: /feed/ 
 Disallow: /tag/
- 
+Disallow:/comments/feed/ 

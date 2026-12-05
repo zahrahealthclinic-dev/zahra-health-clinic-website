@@ -21,7 +21,7 @@
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"></noscript>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-    <link rel="stylesheet" href="css/styles.css?v=20261026-carousel">
+    <link rel="stylesheet" href="css/styles.css?v=20261206-diabetes-care">
     <link rel="stylesheet" href="css/page-images.css?v=20261026-service-cards2">
     <link rel="stylesheet" href="css/mobile-navigation.css?v=20261024-review2">
     <link rel="stylesheet" href="css/chatbot.css?v=3">
@@ -114,7 +114,7 @@
                     <p><a href="/services">Our Services</a> / Diabetes &amp; Weight Management</p>
                     <h1 class="section-title">Diabetes &amp; Weight Management</h1>
                     <p class="section-subtitle">Dr. Ahmed Khalil, Diabetes Consultant and General Physician, offers clear, practical care for blood sugar, weight and related health concerns at Zahra Health Clinic in Bahria Town, Karachi.</p>
-                    <p><a href="/booking" class="btn btn-primary">Book a Consultation</a></p>
+                    <p><a href="/booking?treatment=Consultation" class="btn btn-primary">Book a Consultation</a></p>
                 </div>
                 <div class="page-hero-visual page-hero-visual--portrait" aria-hidden="true">
                     <img src="assets/pages/diabetes-hero.webp" srcset="assets/pages/diabetes-hero-small.webp 400w, assets/pages/diabetes-hero.webp 800w" sizes="(max-width: 900px) 280px, 380px" alt="" width="800" height="1000" fetchpriority="high" decoding="async">
@@ -123,14 +123,113 @@
         </section>
         <section class="services" id="diabetes-services">
             <div class="container">
-                <div class="section-header"><h2 class="section-title">Consultation &amp; Care</h2></div>
-                <div class="services-grid">
+                <div class="section-header">
+                    <h2 class="section-title">Consultation &amp; Care</h2>
+                    <p class="section-subtitle">Get help understanding your blood sugar results, reviewing your
+                        current care and setting weight and health goals that fit your daily routine.</p>
+                </div>
+                <div class="personalized-care-layout">
                     <div class="service-card mobile-nav-target" id="service-diabetes" data-service="diabetes">
+                        <img class="diabetes-service-photo" src="assets/pages/treatments/diabetes-care.jpg"
+                            alt="Blood glucose meter beside fresh vegetables" width="728" height="1096" loading="lazy" decoding="async">
                         <h3>Diabetes &amp; Weight Management Clinic</h3>
-                        <p>Dr. Ahmed Khalil offers clear, practical care for obesity treatment, blood sugar, blood
-                            pressure, high cholesterol, diabetic foot and thyroid concerns.</p><a
-                            href="/booking?treatment=Consultation" class="service-link">Book Consultation <i
-                                class="fas fa-arrow-right"></i></a>
+                        <p>Meet Dr. Ahmed Khalil, Diabetes Consultant and General Physician, to discuss your
+                            results, health history and goals.</p>
+                        <a href="/booking?treatment=Consultation" class="service-link">Book Consultation
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="personalized-care-copy">
+                        <h3>Diabetes and blood sugar review</h3>
+                        <p>Discuss recent blood sugar readings, previous tests and any difficulties with your daily
+                            care. Bring your glucose log or recent HbA1c result if you have one.</p>
+                        <h3>Weight management</h3>
+                        <p>Talk through your eating habits, activity, health history and previous attempts at weight
+                            management. Your doctor can help you set goals and discuss options that suit your needs.</p>
+                        <h3>Related health concerns</h3>
+                        <p>You can also bring up blood pressure, cholesterol, thyroid or diabetes-related foot
+                            concerns. The doctor can discuss whether further tests, follow-up or a referral are appropriate.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="personalized-care">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What to Expect at Your Visit</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="personalized-care-services">
+                        <h3>Bring what you have</h3>
+                        <p>A current medication list, existing lab reports and home blood sugar or blood pressure
+                            readings can help the doctor understand your situation.</p>
+                    </div>
+                    <div class="personalized-care-services">
+                        <h3>Discuss your priorities</h3>
+                        <p>Tell the doctor what brought you in, how your current routine is going and what you would
+                            like to address first.</p>
+                    </div>
+                    <div class="personalized-care-services">
+                        <h3>Plan your next steps</h3>
+                        <p>Before you leave, ask what to track at home, what tests may be needed and when to follow up.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="faq" id="faq" aria-labelledby="diabetes-faq-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" id="diabetes-faq-title">Diabetes &amp; Weight Management FAQs</h2>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="diabetes-faq-doctor">
+                            <span>Who sees patients for diabetes and weight management?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="diabetes-faq-doctor">
+                            <p>Dr. Ahmed Khalil is the clinic’s Diabetes Consultant and General Physician. He sees
+                                patients for blood sugar, weight and related health concerns.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="diabetes-faq-bring">
+                            <span>What should I bring to a diabetes consultation?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="diabetes-faq-bring">
+                            <p>Bring your medication list, any recent test reports and your home blood sugar
+                                readings if you have them. A written list of questions can also help.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="diabetes-faq-weight">
+                            <span>Can I book a visit just for weight management?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="diabetes-faq-weight">
+                            <p>Yes. Select Consultation when booking and mention weight management as your main
+                                concern so the clinic can direct your appointment.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="diabetes-faq-results">
+                            <span>Can I bring existing blood pressure, cholesterol or thyroid results?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="diabetes-faq-results">
+                            <p>Yes. Bring any reports or home readings you already have. The doctor can review
+                                them alongside your other health concerns and discuss follow-up if needed.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="diabetes-faq-follow-up">
+                            <span>How will I know when to return for a follow-up?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="diabetes-faq-follow-up">
+                            <p>Ask your doctor at the visit. Follow-up timing depends on your results, care goals
+                                and whether your plan has changed.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -224,7 +323,7 @@
             class="fab fa-whatsapp"></i></a><button class="back-to-top" id="backToTop" aria-label="Back to top"><i
             class="fas fa-arrow-up"></i></button>
     <script src="scripts/script.js?v=20261201-clean-urls" defer></script>
-    <script src="scripts/chatbot/chatbot-knowledge.js?v=5" defer></script>
+    <script src="scripts/chatbot/chatbot-knowledge.js?v=6" defer></script>
     <script src="scripts/chatbot/chatbot-engine.js?v=1" defer></script>
     <script src="scripts/chatbot/chatbot.js?v=2" defer></script>
 </body>

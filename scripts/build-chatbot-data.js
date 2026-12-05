@@ -122,7 +122,10 @@ divs(read('doctors.html'), 'doctor-card').forEach((block, i) => {
     const qualifications = [...details.matchAll(/<p>([\s\S]*?)<\/p>/g)].map(m => plain(m[1]));
     add('doctor-' + id, title, [specialty, ...qualifications].join('\n'), [title, ...doctorAliases[i]], 'doctors.html#' + id, 'doctor');
 });
-for (const file of ['index.html', 'services.html', 'doctors.html', 'reviews.html', 'why-us.html', 'faq.html', 'before-after.html']) {
+for (const file of [
+    'index.html', 'services.html', 'doctors.html', 'reviews.html', 'why-us.html', 'faq.html', 'before-after.html',
+    'aesthetic-dermatology.html', 'mole-body-minor-procedures.html', 'diabetes-weight-management.html'
+]) {
     for (const block of divs(read(file), 'faq-item')) {
         const button = block.match(/<button\b[^>]*class="faq-question"[^>]*>([\s\S]*?)<\/button>/);
         const answer = divs(block, 'faq-answer')[0];

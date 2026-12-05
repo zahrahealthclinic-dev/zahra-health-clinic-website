@@ -989,6 +989,196 @@
       ],
       "source": "/before-after",
       "category": "faq"
+    },
+    {
+      "id": "faq-79",
+      "title": "What happens at the first visit for aesthetic dermatology?",
+      "answer": "Every treatment starts with an individual assessment. You discuss your concerns with our doctors and receive a treatment plan suited to your needs.",
+      "aliases": [
+        "What happens at the first visit for aesthetic dermatology?"
+      ],
+      "source": "/aesthetic-dermatology",
+      "category": "faq"
+    },
+    {
+      "id": "faq-80",
+      "title": "Is laser hair removal suitable for darker skin tones?",
+      "answer": "Yes. Our Soprano Titanium laser uses double cooling for comfortable sessions, and settings are chosen for darker skin tones. It is done as a course of sessions.",
+      "aliases": [
+        "Is laser hair removal suitable for darker skin tones?"
+      ],
+      "source": "/aesthetic-dermatology",
+      "category": "faq"
+    },
+    {
+      "id": "faq-81",
+      "title": "Is there downtime after CO2 laser resurfacing?",
+      "answer": "Expect redness and peeling for several days, and sometimes longer.",
+      "aliases": [
+        "Is there downtime after CO2 laser resurfacing?"
+      ],
+      "source": "/aesthetic-dermatology",
+      "category": "faq"
+    },
+    {
+      "id": "faq-82",
+      "title": "How long do Botox results last?",
+      "answer": "Botox results typically last three to four months.",
+      "aliases": [
+        "How long do Botox results last?"
+      ],
+      "source": "/aesthetic-dermatology",
+      "category": "faq"
+    },
+    {
+      "id": "faq-83",
+      "title": "How long do dermal filler results last?",
+      "answer": "Dermal filler results often last six to twelve months.",
+      "aliases": [
+        "How long do dermal filler results last?"
+      ],
+      "source": "/aesthetic-dermatology",
+      "category": "faq"
+    },
+    {
+      "id": "faq-84",
+      "title": "How do you treat acne scars?",
+      "answer": "Active acne is treated first. Then the scar approach is planned around your scar type, using laser, microneedling, peels or a combination over several visits.",
+      "aliases": [
+        "How do you treat acne scars?"
+      ],
+      "source": "/aesthetic-dermatology",
+      "category": "faq"
+    },
+    {
+      "id": "faq-85",
+      "title": "How can I book a consultation?",
+      "answer": "You can book online through the clinic's booking page, or message the clinic on WhatsApp at +92 316 4364811.",
+      "aliases": [
+        "How can I book a consultation?"
+      ],
+      "source": "/aesthetic-dermatology",
+      "category": "faq"
+    },
+    {
+      "id": "faq-86",
+      "title": "Is an unusual mole checked before removal?",
+      "answer": "Yes. Mole removal is done carefully with attention to safety, and any unusual mole is assessed properly first.",
+      "aliases": [
+        "Is an unusual mole checked before removal?"
+      ],
+      "source": "/mole-body-minor-procedures",
+      "category": "faq"
+    },
+    {
+      "id": "faq-87",
+      "title": "How many visits does mole or skin tag removal take?",
+      "answer": "Mole removal and skin tag removal usually take one visit. Skin tag removal has minimal downtime, while the small wound after mole removal heals over days to weeks.",
+      "aliases": [
+        "How many visits does mole or skin tag removal take?"
+      ],
+      "source": "/mole-body-minor-procedures",
+      "category": "faq"
+    },
+    {
+      "id": "faq-88",
+      "title": "Which areas can skin tags be removed from?",
+      "answer": "Skin tags can be removed quickly from the neck, eyelids, underarms and other areas.",
+      "aliases": [
+        "Which areas can skin tags be removed from?"
+      ],
+      "source": "/mole-body-minor-procedures",
+      "category": "faq"
+    },
+    {
+      "id": "faq-89",
+      "title": "What can fat dissolving injections treat?",
+      "answer": "They target small, stubborn pockets of fat such as under the chin and along the jawline. Swelling or tenderness may last a few days.",
+      "aliases": [
+        "What can fat dissolving injections treat?"
+      ],
+      "source": "/mole-body-minor-procedures",
+      "category": "faq"
+    },
+    {
+      "id": "faq-90",
+      "title": "How do you approach hair fall treatment?",
+      "answer": "We look for the cause first, such as thyroid, nutrition or stress, and then support regrowth with PRP and other therapies where they make sense.",
+      "aliases": [
+        "How do you approach hair fall treatment?"
+      ],
+      "source": "/mole-body-minor-procedures",
+      "category": "faq"
+    },
+    {
+      "id": "faq-91",
+      "title": "Is stretch marks treatment a single session?",
+      "answer": "No. Treatment is a personalized plan over multiple sessions to soften the look of stretch marks and improve body skin texture. Downtime depends on the method.",
+      "aliases": [
+        "Is stretch marks treatment a single session?"
+      ],
+      "source": "/mole-body-minor-procedures",
+      "category": "faq"
+    },
+    {
+      "id": "faq-92",
+      "title": "How can I book a consultation?",
+      "answer": "You can book online through the clinic's booking page, or message the clinic on WhatsApp at +92 316 4364811.",
+      "aliases": [
+        "How can I book a consultation?"
+      ],
+      "source": "/mole-body-minor-procedures",
+      "category": "faq"
+    },
+    {
+      "id": "faq-93",
+      "title": "Who sees patients for diabetes and weight management?",
+      "answer": "Dr. Ahmed Khalil is the clinic’s Diabetes Consultant and General Physician. He sees patients for blood sugar, weight and related health concerns.",
+      "aliases": [
+        "Who sees patients for diabetes and weight management?"
+      ],
+      "source": "/diabetes-weight-management",
+      "category": "faq"
+    },
+    {
+      "id": "faq-94",
+      "title": "What should I bring to a diabetes consultation?",
+      "answer": "Bring your medication list, any recent test reports and your home blood sugar readings if you have them. A written list of questions can also help.",
+      "aliases": [
+        "What should I bring to a diabetes consultation?"
+      ],
+      "source": "/diabetes-weight-management",
+      "category": "faq"
+    },
+    {
+      "id": "faq-95",
+      "title": "Can I book a visit just for weight management?",
+      "answer": "Yes. Select Consultation when booking and mention weight management as your main concern so the clinic can direct your appointment.",
+      "aliases": [
+        "Can I book a visit just for weight management?"
+      ],
+      "source": "/diabetes-weight-management",
+      "category": "faq"
+    },
+    {
+      "id": "faq-96",
+      "title": "Can I bring existing blood pressure, cholesterol or thyroid results?",
+      "answer": "Yes. Bring any reports or home readings you already have. The doctor can review them alongside your other health concerns and discuss follow-up if needed.",
+      "aliases": [
+        "Can I bring existing blood pressure, cholesterol or thyroid results?"
+      ],
+      "source": "/diabetes-weight-management",
+      "category": "faq"
+    },
+    {
+      "id": "faq-97",
+      "title": "How will I know when to return for a follow-up?",
+      "answer": "Ask your doctor at the visit. Follow-up timing depends on your results, care goals and whether your plan has changed.",
+      "aliases": [
+        "How will I know when to return for a follow-up?"
+      ],
+      "source": "/diabetes-weight-management",
+      "category": "faq"
     }
   ]
 };

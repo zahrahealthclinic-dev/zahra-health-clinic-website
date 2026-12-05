@@ -59,7 +59,7 @@
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Main stylesheet -->
-    <link rel="stylesheet" href="css/styles.css?v=20261130-doctor-portraits">
+    <link rel="stylesheet" href="css/styles.css?v=20261206-diabetes-care">
     <link rel="stylesheet" href="css/home-images.css?v=20261026-care-placement">
 
     <!-- Client-provided homepage structured data -->
@@ -70,15 +70,21 @@
     {
       "@type": "MedicalClinic",
       "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization",
-      "name": "Zahra Skin & Laser Clinic by Dr Hina",
-      "alternateName": "Zahra Skin Laser Clinic",
+      "name": "Zahra Health Clinic",
+      "alternateName": "Zahra Skin Laser Clinic by Dr. Hina",
       "url": "https://www.zahraskinlaserclinicbydrhina.com/",
-      "description": "Skin and laser clinic in Bahria Town, Karachi, offering aesthetic dermatology, laser hair removal, CO2 laser resurfacing, acne and scar treatment, anti-ageing injectables, and diabetes and weight management care.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.zahraskinlaserclinicbydrhina.com/assets/logo/zahra-clinic-logo-transparent.webp"
+      },
+      "image": "https://www.zahraskinlaserclinicbydrhina.com/assets/doctors/dr-hina-wazir.jpeg",
+      "description": "Personalized dermatology, laser and aesthetic care in Bahria Town Karachi, along with diabetes and weight management consultations, guided by experienced medical professionals.",
       "telephone": "+923164364811",
-      "medicalSpecialty": "Dermatology",
+      "email": "zahrahealthclinic@gmail.com",
+      "medicalSpecialty": ["Dermatology", "Endocrine"],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Bahria Town",
+        "streetAddress": "Suite No. 204, 2nd Floor, Jakvani Tower, Midway Commercial B, Bahria Town",
         "addressLocality": "Karachi",
         "addressRegion": "Sindh",
         "addressCountry": "PK"
@@ -89,10 +95,21 @@
           "telephone": "+923164364811",
           "contactType": "customer support",
           "areaServed": "PK",
-          "availableLanguage": [
-            "English",
-            "Urdu"
-          ]
+          "availableLanguage": ["English", "Urdu"],
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "17:30",
+            "closes": "20:30"
+          }
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "17:30",
+          "closes": "20:30"
         }
       ],
       "sameAs": [
@@ -100,260 +117,79 @@
         "https://www.instagram.com/drhinawazir"
       ],
       "areaServed": [
-        {
-          "@type": "City",
-          "name": "Karachi"
-        },
-        {
-          "@type": "Place",
-          "name": "Bahria Town Karachi"
-        }
+        { "@type": "City", "name": "Karachi" },
+        { "@type": "Place", "name": "Bahria Town, Karachi" }
       ],
-      "founder": {
-        "@id": "https://www.zahraskinlaserclinicbydrhina.com/#drhina"
-      },
-      "employee": {
-        "@id": "https://www.zahraskinlaserclinicbydrhina.com/#drhina"
-      },
+      "employee": [
+        { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#dr-hina-wazir" },
+        { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#dr-ahmed-khalil" },
+        { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#dr-saher-fatima" }
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Clinic Treatments and Services",
+        "name": "Skin, Laser & Aesthetic Services",
         "itemListElement": [
-          {
-            "@type": "OfferCatalog",
-            "name": "Diabetes & Weight Management",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Obesity and Weight Management"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Blood Pressure Management"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Blood Sugar and Diabetes Care"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Cholesterol Management"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Diabetic Foot Care"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Thyroid Care"
-                }
-              }
-            ]
-          },
-          {
-            "@type": "OfferCatalog",
-            "name": "Aesthetic Dermatology",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Laser Hair Removal"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Dermal Fillers"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Botox"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "CO2 Laser Skin Resurfacing"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "PRP Scalp Treatment"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Microneedling"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "PRP Face Treatment"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Acne and Acne Scar Treatment"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Chemical Peel"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Hands and Feet Rejuvenation"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "PDRN / Polynucleotide Skin Boosters"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Sculptra and Radiesse Biostimulators"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Exosome Treatment"
-                }
-              }
-            ]
-          },
-          {
-            "@type": "OfferCatalog",
-            "name": "Mole Removal & Other Procedures",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Mole Removal"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Fat Dissolving Injection"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Stretch Marks Treatment"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Antioxidant Injections"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Skin Tags Removal"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Thread Lifting"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Hair Fall Treatment"
-                }
-              }
-            ]
-          }
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "CO2 Laser Resurfacing", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Laser Hair Removal", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HydraFacial", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Botox", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Dermal Fillers", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "PRP Face & Scalp", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Thread Lift", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Skin Boosters, PDRN & Polynucleotide", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Exosome Treatment", "url": "https://www.zahraskinlaserclinicbydrhina.com/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Mole, Skin Tag & Minor Procedures", "url": "https://www.zahraskinlaserclinicbydrhina.com/mole-body-minor-procedures" } },
+          { "@type": "Offer", "itemOffered": { "@type": "MedicalTherapy", "name": "Diabetes & Weight Management", "url": "https://www.zahraskinlaserclinicbydrhina.com/diabetes-weight-management" } }
         ]
       }
     },
     {
-      "@type": "Person",
-      "@id": "https://www.zahraskinlaserclinicbydrhina.com/#drhina",
+      "@type": "Physician",
+      "@id": "https://www.zahraskinlaserclinicbydrhina.com/#dr-hina-wazir",
       "name": "Dr. Hina Wazir",
+      "jobTitle": "RMP, Cosmetologist",
+      "image": "https://www.zahraskinlaserclinicbydrhina.com/assets/doctors/dr-hina-wazir.jpeg",
       "url": "https://www.zahraskinlaserclinicbydrhina.com/doctors",
-      "sameAs": "https://www.instagram.com/drhinawazir",
-      "worksFor": {
-        "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization"
-      },
-      "jobTitle": "RMP, Cosmetologist"
+      "worksFor": { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization" }
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://www.zahraskinlaserclinicbydrhina.com/#dr-ahmed-khalil",
+      "name": "Dr. Ahmed Khalil",
+      "jobTitle": "Diabetes Consultant and General Physician",
+      "image": "https://www.zahraskinlaserclinicbydrhina.com/assets/doctors/dr-ahmed-khalil.jpeg",
+      "url": "https://www.zahraskinlaserclinicbydrhina.com/doctors",
+      "worksFor": { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization" }
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://www.zahraskinlaserclinicbydrhina.com/#dr-saher-fatima",
+      "name": "Dr. Saher Fatima",
+      "jobTitle": "Dermatologist, MBBS (Dip Derm)",
+      "medicalSpecialty": "Dermatology",
+      "url": "https://www.zahraskinlaserclinicbydrhina.com/doctors",
+      "worksFor": { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization" }
     },
     {
       "@type": "WebSite",
       "@id": "https://www.zahraskinlaserclinicbydrhina.com/#website",
       "url": "https://www.zahraskinlaserclinicbydrhina.com/",
-      "name": "Zahra Skin & Laser Clinic by Dr Hina",
+      "name": "Zahra Health Clinic",
       "inLanguage": "en",
-      "publisher": {
-        "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization"
-      }
+      "publisher": { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization" }
     },
     {
       "@type": "WebPage",
       "@id": "https://www.zahraskinlaserclinicbydrhina.com/#webpage",
       "url": "https://www.zahraskinlaserclinicbydrhina.com/",
-      "name": "Zahra Skin & Laser Clinic by Dr Hina | Skin Specialist in Karachi",
+      "name": "Zahra Health Clinic - Aesthetic, Skin & Laser Clinic in Karachi",
+      "description": "Zahra Health Clinic provides personalized dermatology, laser and aesthetic care in Bahria Town Karachi. Consult a trusted skin specialist or dermatologist for professional treatment guidance.",
       "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://www.zahraskinlaserclinicbydrhina.com/#website"
-      },
-      "about": {
-        "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization"
+      "isPartOf": { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#website" },
+      "about": { "@id": "https://www.zahraskinlaserclinicbydrhina.com/#organization" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.zahraskinlaserclinicbydrhina.com/assets/doctors/dr-hina-wazir.jpeg"
       }
     },
     {
@@ -363,72 +199,48 @@
         {
           "@type": "Question",
           "name": "What services does Zahra Health Clinic offer?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Zahra Health Clinic offers aesthetic, dermatology, laser and medical consultation services, including CO2 laser resurfacing, laser facial treatments, laser hair removal, HydraFacial, PRP, Botox, dermal fillers, thread lifts, chemical peels, skin boosters, PDRN, Profhilo and dermatology consultations."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "Zahra Health Clinic offers aesthetic, dermatology, laser and medical consultation services, including CO2 laser resurfacing, laser facial treatments, laser hair removal, HydraFacial, PRP, Botox, dermal fillers, thread lifts, chemical peels, skin boosters, PDRN, Profhilo and dermatology consultations." }
         },
         {
           "@type": "Question",
           "name": "Who is the cosmetologist at Zahra Health Clinic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dr. Hina Wazir, RMP, Cosmetologist, is associated with Zahra Health Clinic and provides aesthetic and cosmetic care based on individual patient needs."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "Dr. Hina Wazir, RMP, Cosmetologist, is associated with Zahra Health Clinic and provides aesthetic and cosmetic care based on individual patient needs." }
         },
         {
           "@type": "Question",
           "name": "Who can I consult for diabetes at Zahra Health Clinic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dr. Ahmed Khalil is a Diabetes Consultant and General Physician at Zahra Health Clinic. Patients can book a consultation for diabetes and general medical concerns."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "Dr. Ahmed Khalil is a Diabetes Consultant and General Physician at Zahra Health Clinic. Patients can book a consultation for diabetes and general medical concerns." }
         },
         {
           "@type": "Question",
           "name": "Does Zahra Health Clinic provide CO2 laser treatment?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Zahra Health Clinic offers CO2 laser resurfacing for selected skin concerns, including acne scars, skin texture and rejuvenation. Treatment suitability should be assessed during a professional consultation."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Zahra Health Clinic offers CO2 laser resurfacing for selected skin concerns, including acne scars, skin texture and rejuvenation. Treatment suitability should be assessed during a professional consultation." }
         },
         {
           "@type": "Question",
           "name": "Is laser hair removal suitable for dark skin?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Laser hair removal can be considered for many skin types, but darker skin requires appropriate technology, settings and professional assessment. Your skin type and hair characteristics should be evaluated before treatment."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "Laser hair removal can be considered for many skin types, but darker skin requires appropriate technology, settings and professional assessment. Your skin type and hair characteristics should be evaluated before treatment." }
         },
         {
           "@type": "Question",
           "name": "What is the best skin tightening treatment?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "There is no single treatment that is appropriate for every patient. The suitable option depends on skin laxity, skin type, age, treatment goals and other individual factors. A consultation can help identify appropriate options."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "There is no single treatment that is appropriate for every patient. The suitable option depends on skin laxity, skin type, age, treatment goals and other individual factors. A consultation can help identify appropriate options." }
         },
         {
           "@type": "Question",
           "name": "Where is Zahra Health Clinic located?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Zahra Health Clinic is located at Suite No. 204, 2nd Floor, Jakvani Tower, Midway Commercial B, Bahria Town, Karachi."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "Zahra Health Clinic is located at Suite No. 204, 2nd Floor, Jakvani Tower, Midway Commercial B, Bahria Town, Karachi." }
         },
         {
           "@type": "Question",
           "name": "How can I book an appointment?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can contact Zahra Health Clinic by phone or WhatsApp to discuss your concerns and arrange an appointment with the relevant doctor."
-          }
+          "acceptedAnswer": { "@type": "Answer", "text": "You can contact Zahra Health Clinic by phone or WhatsApp to discuss your concerns and arrange an appointment with the relevant doctor." }
         }
       ]
     }
   ]
 }
-    </script>
+</script>
     <link rel="stylesheet" href="css/mobile-navigation.css?v=20261024-review2">
     <link rel="stylesheet" href="css/chatbot.css?v=3">
 </head>
@@ -656,7 +468,8 @@
 
             <div class="services-grid service-category-grid">
                 <div class="service-card service-category-card">
-                    <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                    <img class="diabetes-service-photo" src="assets/pages/treatments/diabetes-care.jpg"
+                        alt="Blood glucose meter beside fresh vegetables" width="728" height="1096" loading="lazy" decoding="async">
                     <h3>Diabetes &amp; Weight Management</h3>
                     <p>Doctor-led care for blood sugar, weight and related health concerns.</p>
                     <ul class="service-category-list">
@@ -1597,7 +1410,7 @@
 
     <!-- Scripts -->
     <script src="scripts/script.js?v=20261201-clean-urls" defer></script>
-    <script src="scripts/chatbot/chatbot-knowledge.js?v=5" defer></script>
+    <script src="scripts/chatbot/chatbot-knowledge.js?v=6" defer></script>
     <script src="scripts/chatbot/chatbot-engine.js?v=1" defer></script>
     <script src="scripts/chatbot/chatbot.js?v=2" defer></script>
 </body>

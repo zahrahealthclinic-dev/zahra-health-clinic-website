@@ -944,6 +944,18 @@ body {
     margin-top: auto;
 }
 
+.diabetes-service-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    max-height: 300px;
+    object-fit: cover;
+    object-position: center 73%;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
 .service-card::before {
     content: '';
     position: absolute;
